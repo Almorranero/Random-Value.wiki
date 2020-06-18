@@ -34,8 +34,11 @@ El jugador puede manipular ciertos objetos que le pueden ayudar a superar una fa
 
 **Cámara:** La cámara que se utilizará en nuestro juego será en 3ª persona, dado a que da la posibilidad de ver con más facilidad lo que te rodea, tanto obstáculos como tus mismos contrincantes.
 Periféricos: Los periféricos que se usarían para el juego serían aquellos que te permitan controlar al personaje, tales como teclado y ratón.
+
 **Controles:** Los controles básicos de movimiento para el muñeco, tales como WASD
 , espacio para saltar, shift para correr y los botones izq y der del ratón para golpear o agarrar con ambas manos.
+
 **Puntuación:** La puntuación funciona a base de tiempo, ya que el ultimo va ser el que haya estado más tiempo en el mapa, es decir, gana el que tiene menor tiempo.
+
 **Guardar/Cargar:** Poder guardar el mapa que estés jugando o poder guardar las tres últimas partidas. 
 
