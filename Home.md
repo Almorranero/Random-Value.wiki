@@ -183,7 +183,7 @@ Estacion→      Sonido tren → https://www.youtube.com/watch?v=SQDvyTZ-qDA
 
 Molinillo → 	Sonido Molinillo →https://www.youtube.com/watch?v=VSKzjBSsKHE
 
-MIEMBROS DEL EQUIPO: 
+### MIEMBROS DEL EQUIPO: 
 
 Luca Toral: 	Texturització & Animació
 
@@ -194,7 +194,7 @@ Carlos Gómez: Programació & Level Design
 Josep Mª Oliva: Modelador & Texturizació
 
 
-DETALLES DE PRODUCCIÓN:.
+### DETALLES DE PRODUCCIÓN:.
 
 Fecha de Inicio: 5, Marzo, 2020.
 
