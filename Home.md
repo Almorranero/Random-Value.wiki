@@ -136,7 +136,8 @@ General →	Sonido colisión personaje/superficie → A elegir https://www.youtu
 		Sonido Fiuw → Sin resultados de momento
 
 Sonido Punch →  https://www.youtube.com/watch?v=RG8GgFtPf28
-                       
+                
+       
 Salas → 	Sonido rotación habitaciones → Sin resultados de momento
 
 		Sonido trampolín→ https://www.youtube.com/watch?v=l8Pzv8KzGf8
@@ -145,9 +146,11 @@ Salas → 	Sonido rotación habitaciones → Sin resultados de momento
 
 		Música màgia → https://www.youtube.com/watch?v=G_FgOaofZJw
 
+
 Rombo → 	Sonido cañones → https://www.youtube.com/watch?v=snmRFnpYesE
 
 		Sonido enemigos → Zombie minecraft https://www.youtube.com/watch?v=2S-wuQ5p_RM
+
 
 Cuerdas → 	Sonido puñetazo → https://www.youtube.com/watch?v=RG8GgFtPf28
 
@@ -158,6 +161,7 @@ Cuerdas → 	Sonido puñetazo → https://www.youtube.com/watch?v=RG8GgFtPf28
 		Sonido “Boing”→ https://www.youtube.com/watch?v=iew9op9aPLQ
 
 		Sonido “Splash”→ https://www.youtube.com/watch?v=SulUPYOLqH0 
+
 
 Circo → 	Sonido elices → https://www.youtube.com/watch?v=Mk5zMxYVca0
 
@@ -182,15 +186,20 @@ Molinillo → 	Sonido Molinillo →https://www.youtube.com/watch?v=VSKzjBSsKHE
 MIEMBROS DEL EQUIPO: 
 
 Luca Toral: 	Texturització & Animació
+
 Artur Ferret:	Modelador & Animació
+
 Carlos Gómez: Programació & Level Design
+
 Josep Mª Oliva: Modelador & Texturizació
 
 
 DETALLES DE PRODUCCIÓN:.
 
 Fecha de Inicio: 5, Marzo, 2020.
+
 Fecha de Terminación: 1, Junio, 2020
+
 Presupuesto: 34.000€
 
 
