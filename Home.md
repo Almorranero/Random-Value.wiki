@@ -145,22 +145,35 @@ Cuerdas → 	Sonido puñetazo → https://www.youtube.com/watch?v=RG8GgFtPf28
 		Sonido Agua → https://freesound.org/people/JAIRODALLOS/sounds/388129/
 		Sonido Cuerda→ https://www.youtube.com/watch?v=UFi40hRSmpg
 		Sonido “Boing”→ https://www.youtube.com/watch?v=iew9op9aPLQ
-		Sonido “Splash”→ https://www.youtube.com/watch?v=SulUPYOLqH0 Entre todos los que                                
- hay, hay varios de Splash
+		Sonido “Splash”→ https://www.youtube.com/watch?v=SulUPYOLqH0 
 
 Circo → 	Sonido elices → https://www.youtube.com/watch?v=Mk5zMxYVca0
 		Sonido trampolin → https://www.youtube.com/watch?v=l8Pzv8KzGf8
 		Sonido piedras grandes → https://www.youtube.com/watch?v=cTTdlw4CQ3k
 
-Mansion →	 Sonido pisadas alfombra →Sonido pisadas maderas →https://www.youtube.com/watch?v=Rp0MzqhS7xc
-
+Mansion →	Sonido pisadas alfombra →Sonido pisadas maderas →https://www.youtube.com/watch?v=Rp0MzqhS7xc
 		Sonido madera chirriante →Grabado en audio 
 		Sonido puerta chirriante →Grabado en audio
+
 		Musica mansion → https://www.youtube.com/watch?v=SaCheA6Njc4
 		Sonido de obtención llave →
 
 Estacion→      Sonido tren → https://www.youtube.com/watch?v=SQDvyTZ-qDA
 
 Molinillo → 	Sonido Molinillo →https://www.youtube.com/watch?v=VSKzjBSsKHE
+
+MIEMBROS DEL EQUIPO: 
+
+Luca Toral: 	Texturització & Animació
+Artur Ferret:	Modelador & Animació
+Carlos Gómez: Programació & Level Design
+Josep Mª Oliva: Modelador & Texturizació
+
+
+DETALLES DE PRODUCCIÓN:.
+
+Fecha de Inicio: 5, Marzo, 2020.
+Fecha de Terminación: 1, Junio, 2020
+Presupuesto: 34.000€
 
 
