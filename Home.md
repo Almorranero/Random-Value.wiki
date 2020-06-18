@@ -128,34 +128,51 @@ Llave inglesa, Bate de Béisbol, Palo de golf, Nunchaku.
 ### MÚSICA Y SONIDOS:
 
 General →	Sonido colisión personaje/superficie → A elegir https://www.youtube.com/watch?v=PxknsU292vM
+
                 Música Menú principal →  https://freesound.org/people/szymalix/sounds/496832/
+
 		Música ambiental → Estilo Crash Bandicoot https://www.youtube.com/watch?v=4i8qAZOu5-g
+
 		Sonido Fiuw → Sin resultados de momento
+
 Sonido Punch →  https://www.youtube.com/watch?v=RG8GgFtPf28
                        
 Salas → 	Sonido rotación habitaciones → Sin resultados de momento
+
 		Sonido trampolín→ https://www.youtube.com/watch?v=l8Pzv8KzGf8
+
 		Sonido cañones → https://www.youtube.com/watch?v=snmRFnpYesE
+
 		Música màgia → https://www.youtube.com/watch?v=G_FgOaofZJw
 
 Rombo → 	Sonido cañones → https://www.youtube.com/watch?v=snmRFnpYesE
+
 		Sonido enemigos → Zombie minecraft https://www.youtube.com/watch?v=2S-wuQ5p_RM
 
 Cuerdas → 	Sonido puñetazo → https://www.youtube.com/watch?v=RG8GgFtPf28
+
 		Sonido Agua → https://freesound.org/people/JAIRODALLOS/sounds/388129/
+
 		Sonido Cuerda→ https://www.youtube.com/watch?v=UFi40hRSmpg
+
 		Sonido “Boing”→ https://www.youtube.com/watch?v=iew9op9aPLQ
+
 		Sonido “Splash”→ https://www.youtube.com/watch?v=SulUPYOLqH0 
 
 Circo → 	Sonido elices → https://www.youtube.com/watch?v=Mk5zMxYVca0
+
 		Sonido trampolin → https://www.youtube.com/watch?v=l8Pzv8KzGf8
+
 		Sonido piedras grandes → https://www.youtube.com/watch?v=cTTdlw4CQ3k
 
-Mansion →	Sonido pisadas alfombra →Sonido pisadas maderas →https://www.youtube.com/watch?v=Rp0MzqhS7xc
-		Sonido madera chirriante →Grabado en audio 
-		Sonido puerta chirriante →Grabado en audio
+Mansion →	Sonido pisadas alfombra → Sonido pisadas maderas →https://www.youtube.com/watch?v=Rp0MzqhS7xc
+
+		Sonido madera chirriante → Grabado en audio 
+
+		Sonido puerta chirriante → Grabado en audio
 
 		Musica mansion → https://www.youtube.com/watch?v=SaCheA6Njc4
+
 		Sonido de obtención llave →
 
 Estacion→      Sonido tren → https://www.youtube.com/watch?v=SQDvyTZ-qDA
