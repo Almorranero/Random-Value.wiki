@@ -29,5 +29,6 @@ Descripción de personajes
 Nuestro juego se puede resumir en un party game, donde el evento principal es una carrera de entre 1-4 jugadores que según van avanzando se van encontrando obstáculos y minijuegos que tienen que completar para llegar a la meta. Lo que diferencia nuestro juego de los demás son los personajes que puede llevar cada jugador, dado al movimiento flácido de los muñecos, que te supondrá un incremento de dificultad si sumas los obstáculos y los otros jugadores que te pueden impedir llegar a la meta tan fácilmente. Aparte de lo mencionado anteriormente, cada uno tiene una complexión diferente que los diferencia de los demás y puede tener un desempeño distinto al de los demás en algún momento específico de un minijuego, o en la carrera misma.
 
 
-## MECÁNICA DEL JUEGO: El jugador puede manipular ciertos objetos que le pueden ayudar a superar una fase del nivel, también se puede colgar y trepar algunas paredes aunque la gravedad no lo facilita. 
+## MECÁNICA DEL JUEGO: 
+El jugador puede manipular ciertos objetos que le pueden ayudar a superar una fase del nivel, también se puede colgar y trepar algunas paredes aunque la gravedad no lo facilita. 
 
