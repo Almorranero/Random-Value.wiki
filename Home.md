@@ -53,11 +53,13 @@ Colores vivos
 **Estados del Juego:** Multijugador o opciones.
 
 
+
 **Nombre de la Pantalla:** H.U.D.
 
 **Descripción de la Pantalla:** Configuración in game.
 
 **Estados del Juego:** Menú de Pausa/Opciones
+
 
 
 **Nombre de la Pantalla:** Menú de opciones/pause
